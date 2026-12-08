@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destination Details | Somewhere Else</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navbar md:navbar-expand" aria-label="Main navigation">
+            <div class="container">
+                <a href="index.html" class="navbar-brand">Somewhere Else</a>
+
+                <button type="button"
+                        class="btn-icon navbar-toggler"
+                        data-bs-toggle="drawer"
+                        data-bs-target="#siteNav"
+                        aria-controls="siteNav"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+
+                <dialog class="drawer drawer-end"
+                        id="siteNav"
+                        tabindex="-1"
+                        aria-labelledby="menu-title">
+                    <div class="drawer-header">
+                        <p class="drawer-title" id="menu-title">Menu</p>
+                        <button type="button"
+                                class="btn-close"
+                                data-bs-dismiss="drawer"
+                                aria-label="Close menu"></button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a href="index.html" class="nav-link">Destinations</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="detail.html" class="nav-link active" aria-current="page">
+                                    Destination Details
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="contact.html" class="nav-link">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </dialog>
+
+                <div class="nav-actions">
+                    <button type="button"
+                            class="btn-solid theme-primary"
+                            id="themeBtn"
+                            aria-pressed="false">
+                        Dark mode
+                    </button>
+                    <span class="saved-badge" role="status">
+                        Saved: <span id="savedCount">0</span>
+                    </span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <header class="detail-header">
+            <h1 id="destinationTitle">Québec City</h1>
+            <p class="lead" id="destinationDescription">
+                A morning in Old Québec, with time for coffee and a walk above the river.
+            </p>
+        </header>
+
+        <div class="row">
+            <article class="col-12 md:col-8">
+                <figure class="destination-photo">
+                    <!-- Reuse your Québec City hero photo here, or add a different photo to images/. -->
+                    <!-- If you change the photo, update its filename, alt text, and caption. -->
+                    <img src="images/quebec-city.jpg"
+                         alt="A narrow street lined with stone buildings in Old Québec"
+                         id="destinationImage">
+                    <figcaption id="destinationCaption">Old Québec, Québec City</figcaption>
+                </figure>
+
+                <section>
+                    <h2>Spend a day here</h2>
+                    <p id="destinationOverview">
+                        Start with coffee in the upper town, then walk along Dufferin
+                        Terrace for a view of the St. Lawrence River. Head down to
+                        Petit-Champlain and leave some time to wander before lunch.
+                    </p>
+
+                    <p id="extraDetails" hidden>
+                        If you have time in the afternoon, pick one neighbourhood
+                        outside the old town and explore it on foot.
+                    </p>
+
+                    <button type="button"
+                            class="btn-solid theme-primary"
+                            id="readMoreBtn"
+                            aria-controls="extraDetails"
+                            aria-expanded="false">
+                        Read more
+                    </button>
+                </section>
+
+                <section>
+                    <h2>Three stops to make</h2>
+                    <ul id="destinationHighlights">
+                        <li>Dufferin Terrace for the river view</li>
+                        <li>Place Royale for a stop in the lower town</li>
+                        <li>Petit-Champlain for a walk before lunch</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Good to know</h2>
+
+                    <div class="accordion">
+                        <details class="accordion-item">
+                            <summary class="accordion-header" id="destinationQuestion">
+                                Can I do this route on foot?
+                            </summary>
+                            <div class="accordion-body">
+                                <p id="destinationAnswer">
+                                    Yes. Give yourself extra time for the hills and
+                                    stairs between the upper and lower town.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+                </section>
+            </article>
+
+            <aside class="col-12 md:col-4">
+                <h2>At a glance</h2>
+
+                <!-- Use .destination-grid for the custom Grid layout in style.css. -->
+                <dl class="destination-grid">
+                    <div>
+                        <dt>Country</dt>
+                        <dd id="destinationCountry">Canada</dd>
+                    </div>
+                    <div>
+                        <dt>Trip type</dt>
+                        <dd id="destinationType">City break</dd>
+                    </div>
+                    <div>
+                        <dt>Best for</dt>
+                        <dd id="destinationBestFor">History and walking</dd>
+                    </div>
+                    <div>
+                        <dt>Start at</dt>
+                        <dd id="destinationStart">Dufferin Terrace</dd>
+                    </div>
+                </dl>
+
+                <a href="index.html#catalogue">Back to destinations</a>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>Somewhere Else</p>
+            <a href="contact.html">Suggest a destination</a>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

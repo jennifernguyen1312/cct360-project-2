@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Somewhere Else</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navbar md:navbar-expand" aria-label="Main navigation">
+            <div class="container">
+                <a href="index.html" class="navbar-brand">Somewhere Else</a>
+
+                <button type="button"
+                        class="btn-icon navbar-toggler"
+                        data-bs-toggle="drawer"
+                        data-bs-target="#siteNav"
+                        aria-controls="siteNav"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+
+                <dialog class="drawer drawer-end"
+                        id="siteNav"
+                        tabindex="-1"
+                        aria-labelledby="menu-title">
+                    <div class="drawer-header">
+                        <p class="drawer-title" id="menu-title">Menu</p>
+                        <button type="button"
+                                class="btn-close"
+                                data-bs-dismiss="drawer"
+                                aria-label="Close menu"></button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a href="index.html" class="nav-link">Destinations</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="detail.html" class="nav-link">Destination Details</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="contact.html" class="nav-link active" aria-current="page">
+                                    Contact
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </dialog>
+
+                <div class="nav-actions">
+                    <button type="button"
+                            class="btn-solid theme-primary"
+                            id="themeBtn"
+                            aria-pressed="false">
+                        Dark mode
+                    </button>
+                    <span class="saved-badge" role="status">
+                        Saved: <span id="savedCount">0</span>
+                    </span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="contact" aria-labelledby="contact-title">
+            <h1 id="contact-title">Get in touch</h1>
+            <p>Have a destination in mind? Tell us where you’d go and how you’d spend a day there.</p>
+
+            <form id="contactForm" class="contact-form">
+                <div class="form-field">
+                    <label for="firstName" class="form-label">First name</label>
+                    <input type="text" id="firstName" name="firstName"
+                           class="form-control" autocomplete="given-name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="lastName" class="form-label">Last name</label>
+                    <input type="text" id="lastName" name="lastName"
+                           class="form-control" autocomplete="family-name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" id="email" name="email"
+                           class="form-control" autocomplete="email" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="topic" class="form-label">Topic</label>
+                    <select id="topic" name="topic" class="form-control" required>
+                        <option value="">Choose a topic</option>
+                        <option value="suggestion">Suggest a destination</option>
+                        <option value="correction">Suggest a correction</option>
+                        <option value="question">Ask a question</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea id="message" name="message" class="form-control"
+                              rows="5" maxlength="500"
+                              aria-describedby="messageCount" required></textarea>
+                    <p id="messageCount">0 / 500 characters</p>
+                </div>
+
+                <div class="form-check">
+                    <input type="checkbox" id="consent" name="consent"
+                           class="form-check-input" required>
+                    <label for="consent" class="form-check-label">
+                        I agree to be contacted about my message.
+                    </label>
+                </div>
+
+                 <button type="submit" class="btn-solid theme-primary">Send</button>
+         </form>
+        <p id="formStatus" role="status" tabindex="-1"></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>Somewhere Else</p>
+            <a href="contact.html">Suggest a destination</a>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
